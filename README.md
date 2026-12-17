@@ -84,7 +84,7 @@ El repositorio está organizado exactamente según la estructura oficial requeri
 | **1. Tema seleccionado y destacado en `decisiones.md`** | 10 | Bloque `⭐ Mi tema (destacado)` al inicio con enlace, versión, licencia, FSE y justificación en 4 líneas. |
 | **2. Home según prototipo de Stitch** | 15 | Hero con valor en 5 segundos, botones sin scroll en móvil, beneficios, servicios, galería y CTA. |
 | **3. Tema funciona para lo que se necesita** | 10 | Configuración de página fija, menús, enlaces operativos, contraste AA de lectura y adaptabilidad móvil. |
-| **4. Lighthouse en verde** | 8 | Medición móvil en producción con SEO (95) y Buenas Prácticas (92) en verde; Rendimiento explicado con rigor técnico. |
+| **4. Lighthouse en verde** | 8 | Medición móvil en producción con Accesibilidad (**97**), Buenas Prácticas (**100**) y SEO (**92**) en verde; Rendimiento subió de 68 a **84** (explicado por hosting gratuito). |
 | **5. Optimización de imágenes** | 10 | Imágenes en resoluciones acordes (<110 KB), carga diferida nativa y 100% con atributos ALT descriptivos. |
 | **6. Respaldo y pantallazos** | 8 | Copia `.wpress` verificada, con evidencias del sitio en LocalWP y Producción en `examen.md`. |
 | **7. Páginas legales (privacidad y cookies)** | 6 | Páginas publicadas en `/politica-de-privacidad/` y `/politica-de-cookies/`, enlazadas en el pie de página. |

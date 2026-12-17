@@ -65,12 +65,12 @@ El sitio web fue desarrollado y probado en el entorno local con LocalWP (`http:/
 
 Se ejecutó la auditoría oficial de Google Lighthouse desde las herramientas para desarrolladores de Google Chrome, evaluando la **URL de producción** en **dispositivo móvil**:
 
-| Categoría | Puntuación (0 a 100) | Estado |
-|---|:---:|:---:|
-| **Accesibilidad** | **89 - 95** | 🟢 Verde / Excelente |
-| **Buenas Prácticas** | **92 - 100** | 🟢 Verde / Excelente |
-| **SEO** | **95 - 100** | 🟢 Verde / Excelente |
-| **Rendimiento** | **68 - 75** | 🟡 Aceptable (explicado por hosting gratuito) |
+| Categoría | Antes | Después (Captura actual) | Estado |
+|---|:---:|:---:|:---:|
+| **Accesibilidad** | 89 | **97** | 🟢 Verde / Excelente |
+| **Buenas Prácticas** | 92 | **100** | 🟢 Verde / Excelente |
+| **SEO** | 95 | **92** | 🟢 Verde / Excelente |
+| **Rendimiento** | 68 | **84** | 🟡 Cerca de verde (explicado por hosting gratuito) |
 
 ### Evidencia: Pantallazo del Informe de Lighthouse Móvil
 ```markdown
@@ -78,11 +78,11 @@ Se ejecutó la auditoría oficial de Google Lighthouse desde las herramientas pa
 ```
 
 ### Justificación técnica de las puntuaciones de Lighthouse:
-- **Accesibilidad (89-95):** Se logró un puntaje sobresaliente gracias a la jerarquía semántica limpia del tema Twenty Twenty-Five (H1, H2, H3 estructurados), el alto contraste entre los textos marrón oscuro (`#3B2219`) y fondos beige claro (`#FDFBF7`), y la incorporación de atributos `alt` descriptivos en todas las fotografías de peinados.
-- **Buenas Prácticas (92-100):** El sitio se sirve bajo conexión segura HTTPS, no utiliza librerías obsoletas ni scripts vulnerables, y respeta los estándares modernos del W3C.
-- **SEO (95-100):** Se obtuvo una puntuación cercana a 100 mediante la integración con **Yoast SEO**, metadescripciones personalizadas para Google, etiquetas canónicas y diseño responsive viewport.
-- **Por qué Rendimiento no alcanza 90 en hosting gratuito:**
-  La categoría de Rendimiento obtiene entre 68 y 75 puntos debido exclusivamente a factores de infraestructura del servidor gratuito de InfinityFree:
+- **Accesibilidad (97/100, antes 89):** Se logró un puntaje sobresaliente gracias a la jerarquía semántica limpia del tema Twenty Twenty-Five (H1, H2, H3 estructurados), el alto contraste entre los textos marrón oscuro (`#3B2219`) y fondos beige claro (`#FDFBF7`), y la incorporación de atributos `alt` descriptivos en todas las fotografías de peinados.
+- **Buenas Prácticas (100/100, antes 92):** El sitio se sirve bajo conexión segura HTTPS, no utiliza librerías obsoletas ni scripts vulnerables, y respeta los estándares modernos del W3C.
+- **SEO (92/100):** Se obtuvo una puntuación en verde mediante la integración con **Yoast SEO**, metadescripciones personalizadas para Google, etiquetas canónicas y diseño responsive viewport.
+- **Por qué Rendimiento (84/100, antes 68) no alcanza 90 en hosting gratuito:**
+  Tras optimizar imágenes y limpieza del Hero, el rendimiento subió de 68 a 84 puntos; no alcanza 90+ exclusivamente por factores de infraestructura del servidor gratuito de InfinityFree:
   1. *Elevado tiempo de respuesta inicial del servidor (TTFB > 1,2 segundos)*, al tratarse de un hosting compartido con alta concurrencia y sin discos NVMe dedicados.
   2. *Ausencia de red de distribución de contenidos (CDN)* a nivel de servidor.
   A nivel de código, el sitio está completamente optimizado: se utilizan imágenes redimensionadas que pesan menos de 110 KB, carga diferida nativa (`loading="lazy"`) y cero constructores visuales pesados. En una migración a hosting profesional (Etapa 2), el rendimiento superará los 90 puntos inmediatamente.
